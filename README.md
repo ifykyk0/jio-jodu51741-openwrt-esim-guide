@@ -1,8 +1,10 @@
 # Jio JODU51741 5G ODU + OpenWrt: Complete eSIM Setup & Troubleshooting Guide
 
-> **Source:** Reddit post in [r/homelabindia](https://www.reddit.com/r/homelabindia/) by [u/Interesting-Fail7593](https://www.reddit.com/user/Interesting-Fail7593/)
-> **Original post:** https://www.reddit.com/r/homelabindia/comments/1yqxwip/jio_jodu51741_5g_odu_openwrt_complete_esim_setup/
+> **✍️ Original author / Credit:** [u/Interesting-Fail7593](https://www.reddit.com/user/Interesting-Fail7593/) on [r/homelabindia](https://www.reddit.com/r/homelabindia/)
+> **Original post:** [Jio JODU51741 5G ODU + OpenWrt: Complete eSIM Setup & Troubleshooting Guide](https://www.reddit.com/r/homelabindia/comments/1yqxwip/jio_jodu51741_5g_odu_openwrt_complete_esim_setup/)
 > **Posted:** 2026-12-22 · **Flair:** 🛠️ Guide / Tutorial · **Score:** 65 (96% upvoted)
+
+> **🙏 Credits:** All credit for this guide goes to **u/Interesting-Fail7593**. The unlock prerequisite is [JODU51741-Fastboot-Unlock](https://github.com/dc-voltage/JODU51741-Fastboot-Unlock) by [dc-voltage](https://github.com/dc-voltage). See [CREDITS.md](CREDITS.md) for full attribution.
 
 ![Fast.com speed test - 500 Mbps](assets/speedtest_fast_500mbps.png)
 
